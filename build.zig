@@ -26,7 +26,7 @@ pub fn build(b: *std.Build) void {
         .strip = (optimize != .debug),
     });
 
-    // Drop-in native Linux OpenXR 1.1 loader (`libopenxr_loader.so`).
+    // Drop-in native Linux XR 1.1 loader compatibility shared library (`libopenxr_loader.so`).
     const loader_so = b.addLibrary(.{
         .name = "openxr_loader",
         .root_module = potato_mod,
@@ -35,7 +35,7 @@ pub fn build(b: *std.Build) void {
     });
     b.installArtifact(loader_so);
 
-    // Static library for direct Zig embedding (e.g., Vodka / Pisco OpenXR bridge).
+    // Static library for direct Zig embedding (e.g., Vodka / Pisco XR bridge).
     const potato_static = b.addLibrary(.{
         .name = "potato",
         .root_module = potato_mod,
@@ -43,7 +43,11 @@ pub fn build(b: *std.Build) void {
     });
     b.installArtifact(potato_static);
 
-    const test_step = b.step("test", "Run Potato OpenXR 1.1 loader and bridge unit tests");
+    // Install C-ABI compatibility header and relocatable pkg-config metadata.
+    b.installFile("include/openxr/openxr.h", "include/openxr/openxr.h");
+    b.installFile("pkgconfig/openxr.pc", "lib/pkgconfig/openxr.pc");
+
+    const test_step = b.step("test", "Run Potato XR 1.1 loader and bridge unit tests");
     const unit_tests = b.addTest(.{ .root_module = potato_mod });
     test_step.dependOn(&b.addRunArtifact(unit_tests).step);
 }

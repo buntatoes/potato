@@ -1,0 +1,10 @@
+prefix=${pcfiledir}/../..
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: Potato
+Description: Potato independent XR 1.1 loader (compatibility shim, not affiliated with or endorsed by The Khronos Group Inc.)
+Version: 1.1.0
+Libs: -L${libdir} -lopenxr_loader
+Cflags: -I${includedir}

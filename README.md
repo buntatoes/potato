@@ -12,7 +12,7 @@
 
 ## Overview
 
-**Potato** is an independent, from-scratch **Zig** and inline-assembly replacement for `OpenXR-SDK` and `wineopenxr`:
+**Potato** is an independent, from-scratch 100% pure **Zig** and inline-assembly replacement for `OpenXR-SDK` and `wineopenxr` (zero C implementation code; exports thin C ABI compatibility headers in `include/openxr/` for drop-in ecosystem linking):
 1. **Native Linux XR 1.1 Loader (`libopenxr_loader.so`):** Discovers `active_runtime.json`, loads the active Linux XR runtime, negotiates `xrNegotiateLoaderRuntimeInterface`, and dispatches core XR 1.1 C-ABI calls without CMake or C++.
 2. **Windows-to-Linux XR Bridge (`vodkaopenxr`):** Translates Win64/Win32 XR calls (`XR_KHR_D3D11_enable`, `XR_KHR_D3D12_enable`, `XR_KHR_vulkan_enable*`, Win32 QPC time conversion) directly into host XR + Bitters Vulkan swapchain interop.
 

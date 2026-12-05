@@ -10,6 +10,9 @@
 
 ---
 
+> [!NOTE]
+> **Developer's Note:** I am currently in college for Computer Science and learning programming, with an understanding of the core concepts behind low-level languages and other programming languages. I personally designed this project and bounced ideas off of AI (Google Gemini / Antigravity), which assisted in its development.
+
 ## Overview
 
 **Potato** is an independent, from-scratch 100% pure **Zig** and inline-assembly replacement for `OpenXR-SDK` and `wineopenxr` (zero C implementation code; exports thin C ABI compatibility headers in `include/openxr/` for drop-in ecosystem linking):

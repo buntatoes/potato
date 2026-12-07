@@ -15,7 +15,8 @@
 
 ## Overview
 
-**Potato** is an independent, from-scratch 100% pure **Zig** and inline-assembly replacement for `OpenXR-SDK` and `wineopenxr` (zero C implementation code; exports thin C ABI compatibility headers in `include/openxr/` for drop-in ecosystem linking):
+**Potato** is an independent, from-scratch **Zig** and inline-assembly replacement for `OpenXR-SDK` and `wineopenxr` in the **[Pisco](https://github.com/buntatoes/pisco)** compatibility stack (zero C implementation code; exports thin C ABI compatibility headers in `include/openxr/` for drop-in ecosystem linking):
+
 1. **Native Linux XR 1.1 Loader (`libopenxr_loader.so`):** Discovers `active_runtime.json`, loads the active Linux XR runtime, negotiates `xrNegotiateLoaderRuntimeInterface`, and dispatches core XR 1.1 C-ABI calls without CMake or C++.
 2. **Windows-to-Linux XR Bridge (`vodkaopenxr`):** Translates Win64/Win32 XR calls (`XR_KHR_D3D11_enable`, `XR_KHR_D3D12_enable`, `XR_KHR_vulkan_enable*`, Win32 QPC time conversion) directly into host XR + Bitters Vulkan swapchain interop.
 
@@ -28,10 +29,14 @@ zig build test --summary all
 zig build -Doptimize=ReleaseSafe -Dglibc-compat=true
 ```
 
+## Releases & Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) and [GitHub Releases](https://github.com/buntatoes/potato/releases) for version history and release notes.
+
 ## Licensing & Attribution
 
-- **Source Code (Apache-2.0)**: All source code in this repository is `Copyright (c) 2026 buntatoes` and licensed under the **Apache License, Version 2.0** — see [LICENSE](LICENSE).
-- **Name & Logo (All Rights Reserved)**: The **Potato** name, wordmark, and logo (`assets/potato-logo.png`) are `Copyright (c) 2026 buntatoes. All rights reserved.` The Apache License 2.0 does not grant trademark rights to use the Potato name or logo except as required for reasonable and customary attribution.
+- **Source Code (Apache-2.0):** All source code in this repository is `Copyright (c) 2026 buntatoes` and licensed under the **Apache License, Version 2.0** — see [LICENSE](LICENSE).
+- **Name & Logo (All Rights Reserved):** The **Potato** name, wordmark, and logo (`assets/potato-logo.png`) are `Copyright (c) 2026 buntatoes. All rights reserved.` The Apache License 2.0 does not grant trademark rights to use the Potato name or logo except as required for reasonable and customary attribution.
 
 ## Trademarks & Non-Affiliation
 

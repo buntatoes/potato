@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: BlueOak-1.0.0
 // Copyright (c) 2026 buntatoes
 //
 // Potato: Windows PE (`vodkaopenxr`) <-> Linux XR runtime ABI bridge utilities.

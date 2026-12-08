@@ -1,5 +1,5 @@
 /*
- * SPDX-License-Identifier: Apache-2.0
+ * SPDX-License-Identifier: BlueOak-1.0.0
  * Copyright (c) 2026 buntatoes
  *
  * Potato independent XR 1.1 loader (compatibility shim, not affiliated with

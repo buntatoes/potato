@@ -12,5 +12,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Thin C ABI compatibility headers under `include/openxr/`.
 
 ### Changed
+- Changed source license from Apache-2.0 to Blue Oak Model License 1.0.0 (`BlueOak-1.0.0`, [LICENSE](LICENSE)).
 - Defaulted `x86_64` release builds to the portable `x86_64_v2` baseline (`glibc 2.31`).
 - Standardized repository layout, Linux `x86_64` platform documentation, licensing, trademark notices, and static `README.md`.

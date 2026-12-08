@@ -5,7 +5,7 @@
 <h1 align="center">Potato</h1>
 
 <p align="center">
-  <strong>From-scratch Blue Oak Model License 1.0.0 (<code>BlueOak-1.0.0</code>) XR runtime loader (implementing the Khronos OpenXR 1.1 specification) and Windows-to-Linux XR bridge (<code>vodkaopenxr</code>) written in Zig for <a href="https://github.com/buntatoes/pisco">Pisco</a>, <a href="https://github.com/buntatoes/vodka">Vodka</a>, and <a href="https://github.com/buntatoes/bitters">Bitters</a>.</strong>
+  <strong>From-scratch BSD-3-Clause XR runtime loader (implementing the Khronos OpenXR 1.1 specification) and Windows-to-Linux XR bridge (<code>vodkaopenxr</code>) written in Zig for <a href="https://github.com/buntatoes/pisco">Pisco</a>, <a href="https://github.com/buntatoes/vodka">Vodka</a>, and <a href="https://github.com/buntatoes/bitters">Bitters</a>.</strong>
 </p>
 
 ---
@@ -35,8 +35,8 @@ See [CHANGELOG.md](CHANGELOG.md) and [GitHub Releases](https://github.com/buntat
 
 ## Licensing & Attribution
 
-- **Source Code (BlueOak-1.0.0):** All source code in this repository is `Copyright (c) 2026 buntatoes` and licensed under the **Blue Oak Model License 1.0.0** — see [LICENSE](LICENSE).
-- **Name & Logo (All Rights Reserved):** The **Potato** name, wordmark, and logo (`assets/potato-logo.png`) are `Copyright (c) 2026 buntatoes. All rights reserved.` The Blue Oak Model License 1.0.0 does not grant trademark rights to use the Potato name or logo except as required for reasonable and customary attribution.
+- **Source Code (BSD-3-Clause):** All source code in this repository is `Copyright (c) 2026 buntatoes` and licensed under the **BSD 3-Clause License** — see [LICENSE](LICENSE).
+- **Name & Logo (All Rights Reserved):** The **Potato** name, wordmark, and logo (`assets/potato-logo.png`) are `Copyright (c) 2026 buntatoes. All rights reserved.` The BSD 3-Clause License does not grant trademark rights to use the Potato name or logo except as required for reasonable and customary attribution.
 
 ## Trademarks & Non-Affiliation
 

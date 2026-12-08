@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: BlueOak-1.0.0
+// SPDX-License-Identifier: BSD-3-Clause
 // Copyright (c) 2026 buntatoes
 //
 // Potato: Independent XR 1.1 runtime manifest discovery, negotiation, and C-ABI dispatch loader.
